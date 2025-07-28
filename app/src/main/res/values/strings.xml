@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CollegeListApp</string>
+    <string name="Enter_College_Name">Enter College Name</string>
+    <string name="Enter_College_Location">Enter College Location</string>
+</resources>
